@@ -1,0 +1,75 @@
+/* Card bọc ngoài Profile Detail (Chuẩn UI Sidebar) */
+.profileDetail-modern-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eaeaec;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #050505;
+  margin: 0;
+}
+
+/* Phần hiển thị Logo/Avatar khoa */
+.detail-header-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.faculty-logo-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  padding: 4px;
+  border: 2px solid #eaeaec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.faculty-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Danh sách thông tin */
+.detail-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Từng dòng thông tin */
+.detail-item-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.detail-icon {
+  color: #8c939d;
+  font-size: 22px !important;
+  margin-top: 2px;
+}
+
+.detail-text {
+  font-size: 15px;
+  color: #050505;
+  line-height: 1.4;
+}
+
+.detail-text strong {
+  font-weight: 600;
+}
